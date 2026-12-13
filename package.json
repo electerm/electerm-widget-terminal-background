@@ -1,0 +1,62 @@
+{
+  "name": "electerm-widget-terminal-background",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Set the terminal background color independently of the Electerm interface theme.",
+  "author": "Electerm",
+  "homepage": "https://github.com/electerm/electerm-widget-terminal-background",
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  },
+  "electerm": {
+    "id": "terminal-background",
+    "name": "Terminal Background Color",
+    "description": "Set the terminal background color independently of the Electerm interface theme.",
+    "version": "1.0.0",
+    "type": "instance",
+    "singleInstance": true,
+    "autoRun": true,
+    "persist": true,
+    "configs": [
+      {
+        "name": "background",
+        "label": "Background color",
+        "type": "color",
+        "description": "Choose a color that contrasts with your terminal text. The default is black.",
+        "required": true,
+        "default": "#000000"
+      },
+      {
+        "name": "autoRun",
+        "label": "Start with Electerm",
+        "type": "boolean",
+        "description": "Apply your chosen color whenever Electerm starts.",
+        "default": true
+      }
+    ],
+    "assets": {
+      "js": [
+        "theme.js"
+      ],
+      "settings": [
+        "background"
+      ]
+    },
+    "i18n": {
+      "zh_cn": {
+        "name": "终端背景色",
+        "description": "单独设置终端背景色，保持 Electerm 界面主题不变。",
+        "configs": {
+          "background": {
+            "label": "背景色",
+            "description": "请选择与终端文字对比明显的颜色。默认为黑色。"
+          },
+          "autoRun": {
+            "label": "随 Electerm 启动",
+            "description": "每次启动 Electerm 时自动应用所选背景色。"
+          }
+        }
+      }
+    }
+  }
+}
